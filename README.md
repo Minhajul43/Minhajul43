@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=💻+Aspiring+Full+Stack+Web+Developer;🎓+Computer+Science+%26+Engineering+Student;🚀+Passionate+About+Building+Digital+Solutions;🌱+Always+Learning+New+Technologies;❤️+Open+Source+Enthusiast;⚡+Turning+Ideas+Into+Reality" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=💻+Aspiring+Full+Stack+Web+Developer;🎓+Computer+Science+%26+Engineering+Student;🚀+Python+Programmer;🚀+Passionate+About+Building+Digital+Solutions;🌱+Always+Learning+New+Technologies;❤️+Open+Source+Enthusiast;⚡+Turning+Ideas+Into+Reality" alt="Typing SVG"/>
 
 </div>
 
@@ -30,27 +30,6 @@
 
 ---
 
-# 👨‍💻 About Me
-
-```javascript
-const minhajul = {
-
-    name: "Minhajul Islam",
-
-    role: "Aspiring Full Stack Web Developer",
-
-    university: "Jagannath University",
-
-    department: "Computer Science & Engineering",
-
-    currentYear: "2nd Year",
-
-    country: "Bangladesh",
-
-   
-}
-```
-
 ---
 
 ## 🚀 About Me
@@ -59,7 +38,7 @@ I'm a passionate **Computer Science & Engineering student** at **Jagannath Unive
 
 I enjoy building practical software, exploring new technologies, and continuously improving my programming skills.
 
-Currently I'm focusing on becoming a **Professional Full Stack Web Developer** while maintaining strong academic performance.
+Currently I'm focusing on becoming a **Professional Software Engineer** while maintaining strong academic performance.
 
 I believe that
 
@@ -72,8 +51,8 @@ I believe that
 | 🔹 Status | Details |
 |-----------|---------|
 | 🎓 Education | B.Sc. in Computer Science & Engineering |
-| 💻 Current Focus | Full Stack Web Development |
-| 🌱 Learning | Java, JavaScript, React, Node.js |
+| 💻 Current Focus | Academic Performance and also CGPA |
+| 🌱 Learning | Java, JavaScript, SQL , Python |
 | 🚀 Building | Practical Projects & GitHub Portfolio |
 | 🤝 Collaboration | Open Source & Team Projects |
 | 📚 Teaching | Secondary & Intermediate Students |
@@ -89,6 +68,7 @@ I believe that
 
 | ⭐ Project | 📖 Description | 🛠 Tech Stack |
 |-----------|---------------|--------------|
+| [✨Python Assignment ](https://github.com/Minhajul43/assignment-problem-numerical-analysis) | Numerical Analysis based problem Solve  | Python |
 | [✨JavaScript Project](https://github.com/Minhajul43/github-issues-tracker) | here built a project for completing Programming Hero Assignment | JavaScript |
 | [Fun Project](https://github.com/Minhajul43/eid-salami) | Here creating funning project for my Junior in University | JavaScript |
 | [First Project](https://github.com/Minhajul43/Project-Fitness) | First project only using HTML & CSS | HTML & CSS |
@@ -142,7 +122,7 @@ I believe that
 
 - 🌐 Building Responsive Web Applications
 
-- 📚 Learning Full Stack Development
+- 📚 Learning Software Engineer
 
 - 🚀 Improving Git & GitHub Skills
 
@@ -199,26 +179,6 @@ I believe that
 
 ---
 
-# 📅 GitHub Activity
-
-```text
-🌱 Currently Learning
-├── Java ☕
-├── JavaScript ⚡
-├── React ⚛️
-├── Git & GitHub 🌿
-└── Node.js 🚀
-
-📌 Current Focus
-├── Full Stack Development
-├── Building Real Projects
-├── Open Source Contribution
-├── Clean Code
-└── Problem Solving
-```
-
----
-
 # 📊 Profile Summary
 
 <div align="center">
@@ -253,7 +213,7 @@ I believe that
 
 - 🎓 Current Year: 2nd Year 2nd Semester
 - 💻 Strong interest in Software Engineering
-- 📚 Focused on Programming, Data Structures, Algorithms, and Web Development
+- 📚 Focused on Academic Result, Programming, Data Structures, Algorithms Design,SQL and Web Development
 
 ---
 
@@ -264,59 +224,6 @@ I believe that
 - 🌐 Complete Web Development Course
 - 💻 Learning by building real-world projects
 - 🚀 Exploring Full Stack Development
-
----
-
-# 📜 Certifications
-
-> Coming Soon...
-
-- 📌 Web Development Certificate
-- 📌 Java Programming
-- 📌 Git & GitHub
-- 📌 JavaScript
-- 📌 React
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Become a Professional Full Stack Developer
-- ✅ Build 25+ Real World Projects
-- ✅ Contribute to Open Source Projects
-- ✅ Learn React, Node.js & MongoDB
-- ✅ Strengthen Data Structures & Algorithms
-- ✅ Maintain Excellent Academic Performance
-- ✅ Secure a Software Engineering Internship
-- ✅ Build a Professional Portfolio Website
-
----
-
-# 🗺️ Learning Roadmap
-
-```text
-C Programming               ✅ Completed
-
-C++                         ✅ Completed
-
-Java                        🔄 Learning
-
-HTML                        ✅ Completed
-
-CSS                         ✅ Completed
-
-JavaScript                  🔄 Learning
-
-React                       ⏳ Next
-
-Node.js                     ⏳ Next
-
-Express.js                  ⏳ Next
-
-MongoDB                     ⏳ Next
-
-Full Stack Development      🎯 Goal
-```
 
 ---
 
@@ -342,23 +249,9 @@ Full Stack Development      🎯 Goal
 
 </div>
 
-> minhajul255685islam@gmail.com 
+> 
 
 ---
-
-# 💼 Looking For
-
-I'm always interested in:
-
-- 🤝 Open Source Collaboration
-- 💻 Web Development Projects
-- 📚 Learning Opportunities
-- 🚀 Internship Opportunities
-- 🌍 Developer Communities
-
----
-
-
 
 # ❤️ Support My Work
 
