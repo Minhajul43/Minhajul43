@@ -68,6 +68,7 @@ I believe that
 
 | ⭐ Project | 📖 Description | 🛠 Tech Stack |
 |-----------|---------------|--------------|
+| [📡CipherBits-Project](https://github.com/Minhajul43/CipherBits-Project) | Private massaging . Write text and convert binary bit Encrypted massage | JavaScript+CSS+HTML |
 | [✨Python Assignment ](https://github.com/Minhajul43/assignment-problem-numerical-analysis) | Numerical Analysis based problem Solve  | Python |
 | [✨JavaScript Project](https://github.com/Minhajul43/github-issues-tracker) | here built a project for completing Programming Hero Assignment | JavaScript |
 | [Fun Project](https://github.com/Minhajul43/eid-salami) | Here creating funning project for my Junior in University | JavaScript |
