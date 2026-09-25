@@ -30,8 +30,6 @@
 
 ---
 
----
-
 ## 🚀 About Me
 
 I'm a passionate **Computer Science & Engineering student** at **Jagannath University, Dhaka**.
@@ -60,8 +58,6 @@ I believe that
 
 ---
 
----
-
 # 🚀 Featured Projects
 
 > Here are some of my favorite repositories that showcase my learning journey and development skills.
@@ -83,70 +79,6 @@ I believe that
 | [Learning Git & Github](https://github.com/Minhajul43/Git-github-Roadmap) | Complete Learning Pathways Git & Github using AI | AI |
 | [Java Problem](https://github.com/Minhajul43/java-traching-problem) | Practice and solve problem using Java language | Java |
 
-
----
-
-# 🛠 Tech Stack
-
-## 👨‍💻 Programming Languages
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js"/>
-
-</p>
-
----
-
-## 🎨 Frontend Development
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,vite"/>
-
-</p>
-
----
-
-
-## 🔧 Tools & Platforms
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma"/>
-
-</p>
-
----
-
-# 💡 What I'm Working On
-
-- 🌐 Building Responsive Web Applications
-
-- 📚 Learning Software Engineer
-
-- 🚀 Improving Git & GitHub Skills
-
-- 💻 Building Java Projects
-
-- 🎯 Creating Professional Portfolio
-
-- 🤝 Preparing for Open Source Contribution
-
----
-
-
-
-# 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Minhajul43&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Minhajul43&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
 ---
 
 # 🔥 GitHub Streak
@@ -156,27 +88,6 @@ I believe that
 <img src="https://streak-stats.demolab.com?user=Minhajul43&theme=tokyonight&hide_border=true"/>
 
 </div>
-
----
-
-# 📊 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Minhajul43&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Minhajul43&theme=tokyonight&no-frame=true&row=2&column=4"/>
-
-</div>
-
 
 ---
 
